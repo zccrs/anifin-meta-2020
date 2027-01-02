@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv>
-  <title>TAMAYA アニメCM 「誕生日篇」</title>
+  <title>TAMAYA 动画广告「生日篇」</title>
   <originaltitle>TAMAYA アニメCM 「誕生日篇」</originaltitle>
   <year>2020</year>
-  <plot>有限会社 玉家質店のWEBアニメCM 第一弾「誕生日篇」
-質屋という選択肢。自分の為にはもちろん、大切な誰かの笑顔のために。</plot>
+  <plot>玉家典当行网络动画广告第一弹「生日篇」。
+典当行也是一种选择。不仅是为了自己，更是为了重要之人的笑容。</plot>
   <rating>4.5</rating>
   <bangumiid>550492</bangumiid>
   <genre>广告</genre>
@@ -13,4 +13,5 @@
   <genre>WEB</genre>
   <genre>原创</genre>
   <genre>田中智也</genre>
+  <series_title>TAMAYA 动画广告「生日篇」</series_title>
 </tv>

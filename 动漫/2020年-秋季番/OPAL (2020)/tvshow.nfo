@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv>
-  <title>OPAL</title>
+  <title>欧泊</title>
   <originaltitle>OPAL</originaltitle>
   <year>2020</year>
-  <plot>A curious girl investigates the cries she hears coming from a forbidden house across the street.</plot>
+  <plot>一个充满好奇心的女孩去调查从街对面那座禁忌之屋里传来的哭声。</plot>
   <rating>5.8</rating>
   <bangumiid>540093</bangumiid>
   <tmdbid>77974</tmdbid>
@@ -13,4 +13,5 @@
   <genre>美国</genre>
   <genre>WEB</genre>
   <genre>Stauber</genre>
+  <series_title>欧泊</series_title>
 </tv>
