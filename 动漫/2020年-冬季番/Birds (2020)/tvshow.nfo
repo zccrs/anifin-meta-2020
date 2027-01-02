@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv>
-  <title>Birds</title>
+  <title>群鸟</title>
   <originaltitle>Birds</originaltitle>
   <year>2020</year>
   <rating>7</rating>
@@ -8,4 +8,5 @@
   <genre>Joseph.Bennett</genre>
   <genre>2020</genre>
   <genre>Short</genre>
+  <series_title>群鸟</series_title>
 </tv>
